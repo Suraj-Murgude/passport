@@ -6,7 +6,7 @@
   "id": "did:web:Suraj-Murgude.github.io:passport:dev2",
   "verificationMethod": [
     {
-      "publicKeyMultibase": "z6MkttLmQSCNGXXLXeqJ3Ua6ipasvkbkNN7bRHit47f7FHSH",
+      "publicKeyMultibase": "z6MksXxEY5w1pcfSc8NnCrpbN4tPTQGXXctbdzTmTL14cCnk",
       "controller": "did:web:Suraj-Murgude.github.io:passport:dev2",
       "id": "did:web:Suraj-Murgude.github.io:passport:dev2#ED2AlZlM_HYTD-PJkuXjsDFCaPfJ9iB2dm4NFPmRDpI",
       "type": "Ed25519VerificationKey2020",
